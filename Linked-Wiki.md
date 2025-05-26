@@ -1,0 +1,1 @@
+Example of a linked Wiki with Page Title!
